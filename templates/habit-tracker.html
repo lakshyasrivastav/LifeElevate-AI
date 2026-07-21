@@ -1,10 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends "base.html" %}
 
-</body>
-</html>
+{% block title %}Habit Tracker | LifeElevate AI{% endblock %}
+
+{% block content %}
+
+<section class="hero"
+style="background:url('{{ url_for('static', filename='images/fitness.jpeg') }}') center center/cover no-repeat;">
+
+    <div class="overlay">
+
+        <h1>Habit Tracker</h1>
+
+        <p>
+            Small habits create extraordinary results.
+            Track your daily routine and build consistency one day at a time.
+        </p>
+
+        <a href="/dashboard" class="btn">
+            View Dashboard
+        </a>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h2>🏃 Exercise</h2>
+        <p>Track your daily workouts and stay active.</p>
+    </div>
+
+    <div class="card">
+        <h2>📖 Reading</h2>
+        <p>Develop the habit of reading every day.</p>
+    </div>
+
+    <div class="card">
+        <h2>🧘 Meditation</h2>
+        <p>Improve your focus and mental well-being.</p>
+    </div>
+
+    <div class="card">
+        <h2>💧 Water Intake</h2>
+        <p>Stay hydrated and maintain a healthy routine.</p>
+    </div>
+
+</section>
+
+{% endblock %}

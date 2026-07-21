@@ -1,12 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<img src="{{ url_for('static', filename='images/creativity.jpeg') }}">
-<img src="{{ url_for('static', filename='images/journal.jpeg') }}">
+{% extends "base.html" %}
 
-</body>
-</html>
+{% block title %}Creativity{% endblock %}
+
+{% block content %}
+
+<section class="hero"
+style="background:url('{{ url_for('static', filename='images/creativity.jpeg') }}') center/cover;">
+
+<div class="overlay">
+
+<h1>Creativity</h1>
+
+<p>
+Unlock your imagination and creative thinking.
+</p>
+
+</div>
+
+</section>
+
+{% endblock %}

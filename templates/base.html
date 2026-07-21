@@ -1,10 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <title>Title</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}LifeElevate AI{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 </head>
+
 <body>
 
+<nav class="navbar">
+
+    <div class="logo">
+        LifeElevate AI
+    </div>
+
+    <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <li><a href="/dashboard">Dashboard</a></li>
+
+        <li><a href="/journal">Journal</a></li>
+
+        <li><a href="/goal-planner">Goals</a></li>
+
+        <li><a href="/analytics">Analytics</a></li>
+
+        <li><a href="/ai-coach">AI Coach</a></li>
+
+        <li><a href="/login">Login</a></li>
+
+    </ul>
+
+</nav>
+
+{% block content %}
+
+{% endblock %}
+
+<footer class="footer">
+
+    <div>
+
+        <h2>LifeElevate AI</h2>
+
+        <p>
+            Created by <strong>Lakshya Shrivastava</strong>
+        </p>
+
+        <p>
+            © 2026 All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
 </body>
+
 </html>

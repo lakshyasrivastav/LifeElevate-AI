@@ -1,10 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends "base.html" %}
 
-</body>
-</html>
+{% block title %}Analytics{% endblock %}
+
+{% block content %}
+
+<section class="hero"
+style="background:url('{{ url_for('static', filename='images/ai.jpeg') }}') center/cover;">
+
+<div class="overlay">
+
+<h1>Analytics</h1>
+
+<p>
+Visualize your performance with smart insights.
+</p>
+
+</div>
+
+</section>
+
+{% endblock %}

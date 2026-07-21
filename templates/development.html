@@ -1,10 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<img src="{{ url_for('static', filename='images/development.png') }}">
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}Development{% endblock %}
+
+{% block content %}
+
+<section class="hero"
+style="background:url('{{ url_for('static', filename='images/development.png') }}') center/cover;">
+
+<div class="overlay">
+
+<h1>Personal Development</h1>
+
+<p>
+Grow your skills every single day.
+</p>
+
+</div>
+
+</section>
+
+{% endblock %}

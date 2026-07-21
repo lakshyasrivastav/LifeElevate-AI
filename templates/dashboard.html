@@ -1,10 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<img src="{{ url_for('static', filename='images/dashboard.jpeg') }}">
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <h1>Welcome, {{ session.get('user_name', 'User') }} 👋</h1>
+
+    <p>Let's make today productive.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>🔥 Streak</h2>
+            <h3>0 Days</h3>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Goals</h2>
+            <h3>0</h3>
+        </div>
+
+        <div class="card">
+            <h2>✅ Habits</h2>
+            <h3>0</h3>
+        </div>
+
+        <div class="card">
+            <h2>📓 Journal</h2>
+            <h3>0</h3>
+        </div>
+
+    </div>
+
+    <div class="quick-actions">
+
+        <a href="/goal-planner">Goal Planner</a>
+
+        <a href="/habit-tracker">Habit Tracker</a>
+
+        <a href="/journal">Journal</a>
+
+        <a href="/ai-coach">AI Coach</a>
+
+    </div>
+
+</div>
+
+{% endblock %}

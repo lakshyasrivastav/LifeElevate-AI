@@ -1,10 +1,76 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<img src="{{ url_for('static', filename='images/goals.jpeg') }}">
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}Goal Planner{% endblock %}
+
+{% block content %}
+
+<div class="dashboard">
+
+    <h1>🎯 Goal Planner</h1>
+
+    <p>Create goals and track your progress.</p>
+
+    <div class="card" style="margin-top:30px;">
+
+        <form action="/goal-planner" method="POST">
+
+            <input
+                type="text"
+                name="title"
+                placeholder="Goal Title"
+                required>
+
+            <br><br>
+
+            <textarea
+                name="description"
+                placeholder="Description"
+                rows="4"
+                style="width:100%;padding:15px;border-radius:10px;"></textarea>
+
+            <br><br>
+
+            <input
+                type="date"
+                name="deadline"
+                required>
+
+            <br><br>
+
+            <button class="btn" type="submit">
+                Add Goal
+            </button>
+
+        </form>
+
+    </div>
+
+    <div style="margin-top:40px;">
+
+        <h2>Your Goals</h2>
+
+        {% for goal in goals %}
+
+        <div class="card" style="margin-top:20px;">
+
+            <h3>{{ goal.title }}</h3>
+
+            <p>{{ goal.description }}</p>
+
+            <p><strong>Deadline:</strong> {{ goal.deadline }}</p>
+
+            <p><strong>Status:</strong> {{ goal.status }}</p>
+
+        </div>
+
+        {% else %}
+
+        <p>No goals yet.</p>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,28 +1,53 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
 
-<head>
+{% block title %}
+Home | LifeElevate AI
+{% endblock %}
 
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>LifeElevate</title>
-
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-
-</head>
-
-<body>
+{% block content %}
 
 <section class="hero">
 
-    <img src="{{ url_for('static', filename='images/hero.jpeg') }}" alt="Hero Image">
+    <div class="overlay">
+
+        <h1>Transform Your Life with AI</h1>
+
+        <p>
+            Improve your lifestyle, build better habits,
+            become more creative,
+            and achieve your goals.
+        </p>
+
+        <a href="/register" class="btn">
+            Start Your Journey
+        </a>
+
+    </div>
 
 </section>
 
-<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+<section class="features">
 
-</body>
+    <div class="card">
+        <h2>🌿 Lifestyle</h2>
+        <p>Create a healthier and happier lifestyle.</p>
+    </div>
 
-</html>
+    <div class="card">
+        <h2>🎯 Goal Planner</h2>
+        <p>Plan every goal step by step.</p>
+    </div>
+
+    <div class="card">
+        <h2>🧠 AI Coach</h2>
+        <p>Your personal AI mentor.</p>
+    </div>
+
+    <div class="card">
+        <h2>📈 Analytics</h2>
+        <p>Track your progress beautifully.</p>
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,10 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends "base.html" %}
 
-</body>
-</html>
+{% block title %}Journal{% endblock %}
+
+{% block content %}
+
+<section class="hero"
+style="background:url('{{ url_for('static', filename='images/journal.jpeg') }}') center/cover;">
+
+<div class="overlay">
+
+<h1>Journal</h1>
+
+<p>
+Write your thoughts and memories every day.
+</p>
+
+</div>
+
+</section>
+
+{% endblock %}

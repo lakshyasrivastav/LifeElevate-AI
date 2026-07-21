@@ -1,10 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<img src="{{ url_for('static', filename='images/ai.jpeg') }}">
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}AI Coach{% endblock %}
+
+{% block content %}
+
+<section class="hero"
+style="background:url('{{ url_for('static', filename='images/ai.jpeg') }}') center/cover;">
+
+<div class="overlay">
+
+<h1>AI Coach</h1>
+
+<p>
+Your intelligent assistant for daily growth.
+</p>
+
+</div>
+
+</section>
+
+{% endblock %}
